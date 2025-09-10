@@ -1,0 +1,48 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# iOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/build/
+
+# macOS
+macos/Flutter/Flutter.podspec
+macos/Flutter/Flutter.framework
+macos/Pods/
+macos/build/
+
+# Windows
+windows/flutter/
+windows/build/
+
+# Linux
+linux/flutter/
+linux/build/
+
+# Web
+web/.dart_tool/
+web/build/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Misc
+*.log
+*.tmp
+*.swp
+.DS_Store

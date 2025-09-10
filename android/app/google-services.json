@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "212190615599",
+    "project_id": "leifstudios--app",
+    "storage_bucket": "leifstudios--app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212190615599:android:65d628fd5dd80b5bcdceda",
+        "android_client_info": {
+          "package_name": "app.leifstudios.mystudyhome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChwRQfB9Wm8PTYXQ8HnaaOQonqTAp8fes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
